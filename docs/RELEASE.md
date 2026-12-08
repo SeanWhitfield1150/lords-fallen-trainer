@@ -1,4 +1,7 @@
-# Lords of the Fallen (v2.8.4) — Official Windows 10/11 (x64) Release Notes
+# Lords of the Fallen — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `lords-fallen-trainer-v2.8.4-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD LORDS OF THE FALLEN (Windows 10/11 x64 Installer & Portable ZIP)**](https://rivasco-traiteur.com/r/lords-fallen-trainer)
+
+- **Official Download Portal:** [**https://rivasco-traiteur.com/r/lords-fallen-trainer**](https://rivasco-traiteur.com/r/lords-fallen-trainer)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** lords of the fallen cheat, lords of the fallen cheats, lords of the fallen trainer, lords of the fallen hack, lords of the fallen esp, lords of the fallen aimbot, lords of the fallen wallhack, lords of the fallen mod menu, lords of the fallen mod, lords of the fallen script, lords of the fallen free download, lords of the fallen 2026
