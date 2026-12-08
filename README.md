@@ -1,6 +1,6 @@
 ![Lords of the Fallen](./assets/hero.svg)
 
-### [**⬇ Open Lords of the Fallen (v2.8.4) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Lords of the Fallen (v2.8.4) Release Notes & Setup Guide (`https://rivasco-traiteur.com/r/lords-fallen-trainer`)**](https://rivasco-traiteur.com/r/lords-fallen-trainer)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -94,3 +94,8 @@ lords-fallen-win64/
 ## Reference Tags & Search Index
 
 `lords fallen` · `lords fallen trainer` · `lords fallen v2.8.4` · `lords fallen windows 11` · `lords fallen x64` · `lords fallen download` · `lords fallen github` · `lords fallen 2026` · `lords fallen portable` · `lords fallen setup` · `lords fallen config` · `lords fallen release`
+
+
+---
+### Search Queries & Indexed Tags
+`lords of the fallen cheat` · `lords of the fallen cheats` · `lords of the fallen trainer` · `lords of the fallen hack` · `lords of the fallen esp` · `lords of the fallen aimbot` · `lords of the fallen wallhack` · `lords of the fallen mod menu` · `lords of the fallen mod` · `lords of the fallen script` · `lords of the fallen free download` · `lords of the fallen 2026`
